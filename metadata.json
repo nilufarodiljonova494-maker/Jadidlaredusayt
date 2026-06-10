@@ -1,0 +1,8 @@
+{
+  "name": "JadidEdu",
+  "description": "Sariboyeva Azizaning 'JadidEdu' elektron platformasi - Jadid pedagogikasi, eski boshlang'ich ta'lim darslari, jadid adiblari asarlari va ularning pedagogik qarashlarini zamonaviy boshlang'ich ta'lim bilan bog'lash tizimi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
